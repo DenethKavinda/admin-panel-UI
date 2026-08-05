@@ -98,7 +98,6 @@
             background: linear-gradient(135deg, rgba(56, 189, 248, 0.14) 0%, rgba(14, 165, 233, 0.03) 100%);
             border: 3.5px solid rgba(56, 189, 248, 0.22);
             border-top: 7px solid rgba(186, 230, 253, 0.35);
-            /* Translucent Top Highlight */
             backdrop-filter: blur(40px);
             -webkit-backdrop-filter: blur(40px);
             box-shadow:
@@ -124,7 +123,6 @@
             background: linear-gradient(145deg, rgba(14, 42, 71, 0.6) 0%, rgba(3, 18, 36, 0.45) 100%);
             border: 3px solid rgba(56, 189, 248, 0.18);
             border-top: 6px solid rgba(186, 230, 253, 0.3);
-            /* Translucent Top Highlight */
             backdrop-filter: blur(32px);
             -webkit-backdrop-filter: blur(32px);
             box-shadow:
@@ -142,30 +140,107 @@
                 inset 0 3px 6px 0 rgba(186, 230, 253, 0.25);
         }
 
+        /* Stat Cards with Wide Spread Glows */
         .stat-card {
             position: relative;
             overflow: hidden;
             border-radius: 18px;
-            padding: 1rem 1.1rem;
-            background: linear-gradient(135deg, rgba(56, 189, 248, 0.12) 0%, rgba(2, 132, 199, 0.02) 100%);
-            border: 3px solid rgba(56, 189, 248, 0.2);
-            border-top: 6px solid rgba(186, 230, 253, 0.32);
-            /* Translucent Top Highlight */
-            box-shadow:
-                0 20px 40px -5px rgba(0, 0, 0, 0.8),
-                inset 0 2.5px 5px 0 rgba(186, 230, 253, 0.2),
-                inset 0 -2px 4px 0 rgba(0, 0, 0, 0.7);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            padding: 1.1rem 1.2rem;
+            transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
         .stat-card:hover {
             transform: translateY(-6px) scale(1.02);
-            border-top-color: rgba(186, 230, 253, 0.55);
-            border-color: rgba(56, 189, 248, 0.45);
-            box-shadow:
-                0 35px 60px -10px rgba(0, 0, 0, 0.9),
-                0 0 25px 2px rgba(56, 189, 248, 0.2),
-                inset 0 3px 6px 0 rgba(186, 230, 253, 0.35);
+        }
+
+        /* Blue Spread */
+        .stat-card.card-blue {
+            background: radial-gradient(circle at 10% 10%, rgba(56, 189, 248, 0.22) 0%, rgba(2, 6, 23, 0.85) 85%);
+            border: 3px solid rgba(56, 189, 248, 0.4);
+            border-top: 6px solid rgba(186, 230, 253, 0.6);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(56, 189, 248, 0.25);
+        }
+
+        .stat-card.card-blue:hover {
+            border-color: rgba(56, 189, 248, 0.8);
+            box-shadow: 0 0 45px 8px rgba(56, 189, 248, 0.35), inset 0 0 40px rgba(56, 189, 248, 0.4);
+        }
+
+        .stat-card.card-blue .stat-val {
+            color: #38bdf8;
+            text-shadow: 0 0 16px rgba(56, 189, 248, 0.6);
+        }
+
+        /* Purple Spread */
+        .stat-card.card-purple {
+            background: radial-gradient(circle at 10% 10%, rgba(168, 85, 247, 0.22) 0%, rgba(2, 6, 23, 0.85) 85%);
+            border: 3px solid rgba(168, 85, 247, 0.4);
+            border-top: 6px solid rgba(233, 213, 255, 0.6);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(168, 85, 247, 0.25);
+        }
+
+        .stat-card.card-purple:hover {
+            border-color: rgba(168, 85, 247, 0.8);
+            box-shadow: 0 0 45px 8px rgba(168, 85, 247, 0.35), inset 0 0 40px rgba(168, 85, 247, 0.4);
+        }
+
+        .stat-card.card-purple .stat-val {
+            color: #c084fc;
+            text-shadow: 0 0 16px rgba(168, 85, 247, 0.6);
+        }
+
+        /* Green Spread */
+        .stat-card.card-green {
+            background: radial-gradient(circle at 10% 10%, rgba(34, 197, 94, 0.22) 0%, rgba(2, 6, 23, 0.85) 85%);
+            border: 3px solid rgba(34, 197, 94, 0.4);
+            border-top: 6px solid rgba(187, 247, 208, 0.6);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(34, 197, 94, 0.25);
+        }
+
+        .stat-card.card-green:hover {
+            border-color: rgba(34, 197, 94, 0.8);
+            box-shadow: 0 0 45px 8px rgba(34, 197, 94, 0.35), inset 0 0 40px rgba(34, 197, 94, 0.4);
+        }
+
+        .stat-card.card-green .stat-val {
+            color: #4ade80;
+            text-shadow: 0 0 16px rgba(34, 197, 94, 0.6);
+        }
+
+        /* Amber Spread */
+        .stat-card.card-amber {
+            background: radial-gradient(circle at 10% 10%, rgba(245, 158, 11, 0.22) 0%, rgba(2, 6, 23, 0.85) 85%);
+            border: 3px solid rgba(245, 158, 11, 0.4);
+            border-top: 6px solid rgba(254, 240, 138, 0.6);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(245, 158, 11, 0.25);
+        }
+
+        .stat-card.card-amber:hover {
+            border-color: rgba(245, 158, 11, 0.8);
+            box-shadow: 0 0 45px 8px rgba(245, 158, 11, 0.35), inset 0 0 40px rgba(245, 158, 11, 0.4);
+        }
+
+        .stat-card.card-amber .stat-val {
+            color: #fbbf24;
+            text-shadow: 0 0 16px rgba(245, 158, 11, 0.6);
+        }
+
+        /* Red Spread */
+        .stat-card.card-red {
+            background: radial-gradient(circle at 10% 10%, rgba(244, 63, 94, 0.22) 0%, rgba(2, 6, 23, 0.85) 85%);
+            border: 3px solid rgba(244, 63, 94, 0.4);
+            border-top: 6px solid rgba(254, 205, 211, 0.6);
+            box-shadow: 0 20px 40px -5px rgba(0, 0, 0, 0.8), inset 0 0 30px rgba(244, 63, 94, 0.25);
+        }
+
+        .stat-card.card-red:hover {
+            border-color: rgba(244, 63, 94, 0.8);
+            box-shadow: 0 0 45px 8px rgba(244, 63, 94, 0.35), inset 0 0 40px rgba(244, 63, 94, 0.4);
+        }
+
+        .stat-card.card-red .stat-val {
+            color: #fb7185;
+            text-shadow: 0 0 16px rgba(244, 63, 94, 0.6);
         }
 
         .stat-card .spark {
@@ -173,8 +248,8 @@
             left: 0;
             right: 0;
             bottom: 0;
-            height: 26px;
-            opacity: .9;
+            height: 28px;
+            opacity: 1;
         }
 
         .grad-cta {
@@ -553,101 +628,120 @@
                     </div>
                 </div>
 
-                {{-- stat cards --}}
+                {{-- 5 distinct stat cards with spread color glow --}}
                 @php
                 $stats = [
-                ['label'=>'Total Revenue','value'=>'₹42,68,750','delta'=>'+18.6% vs last month','up'=>true,'grad'=>['#38bdf8','#22c55e']],
-                ['label'=>'Total Jobs','value'=>'1,246','delta'=>'+12.3% vs last month','up'=>true,'grad'=>['#8b5cf6','#38bdf8']],
-                ['label'=>'Completed Jobs','value'=>'1,112','delta'=>'89.2% completion rate','up'=>true,'grad'=>['#22c55e','#4ade80']],
-                ['label'=>'Pending Jobs','value'=>'134','delta'=>'-5.1% vs last month','up'=>false,'grad'=>['#f59e0b','#fbbf24']],
-                ['label'=>'Cancelled Jobs','value'=>'23','delta'=>'-2.3% vs last month','up'=>false,'grad'=>['#f43f5e','#fb7185']],
+                ['label'=>'Total Revenue','value'=>'₹42,68,750','delta'=>'+18.6% vs last month','color'=>'#38bdf8','textClass'=>'text-sky-300','cardClass'=>'card-blue'],
+                ['label'=>'Total Jobs','value'=>'1,246','delta'=>'+12.3% vs last month','color'=>'#a855f7','textClass'=>'text-purple-300','cardClass'=>'card-purple'],
+                ['label'=>'Completed Jobs','value'=>'1,112','delta'=>'89.2% completion rate','color'=>'#22c55e','textClass'=>'text-emerald-300','cardClass'=>'card-green'],
+                ['label'=>'Pending Jobs','value'=>'134','delta'=>'-5.1% vs last month','color'=>'#f59e0b','textClass'=>'text-amber-300','cardClass'=>'card-amber'],
+                ['label'=>'Cancelled Jobs','value'=>'23','delta'=>'-2.3% vs last month','color'=>'#f43f5e','textClass'=>'text-rose-300','cardClass'=>'card-red'],
                 ];
                 @endphp
                 <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 mb-6">
                     @foreach($stats as $s)
-                    <div class="stat-card">
-                        <p class="text-[11px] text-sky-200/80 font-medium">{{ $s['label'] }}</p>
-                        <p class="text-xl font-extrabold text-white mt-1">{{ $s['value'] }}</p>
-                        <p class="text-[10.5px] font-semibold mt-1 {{ $s['up'] ? 'up' : 'down' }}">{{ $s['delta'] }}</p>
+                    <div class="stat-card {{ $s['cardClass'] }}">
+                        <p class="text-[11px] font-medium {{ $s['textClass'] }}">{{ $s['label'] }}</p>
+                        <p class="text-xl font-extrabold stat-val mt-1">{{ $s['value'] }}</p>
+                        <p class="text-[10.5px] font-semibold mt-1" style="color: {{ $s['color'] }}">{{ $s['delta'] }}</p>
                         <svg class="spark" viewBox="0 0 100 26" preserveAspectRatio="none">
-                            <polyline points="0,20 15,15 30,18 45,8 60,12 75,4 100,10" fill="none" stroke="{{ $s['grad'][0] }}" stroke-width="2" opacity=".9" />
+                            <polyline points="0,20 15,15 30,18 45,8 60,12 75,4 100,10" fill="none" stroke="{{ $s['color'] }}" stroke-width="2.5" opacity="1" />
                         </svg>
                     </div>
                     @endforeach
                 </div>
 
-                {{-- donut + revenue trend --}}
+                {{-- donut circle bar + purple revenue trend --}}
                 <div class="grid grid-cols-1 lg:grid-cols-[1fr_1.4fr] gap-4 mb-5">
-                    {{-- donut --}}
-                    <div class="glass-soft rounded-2xl p-5">
-                        <h3 class="text-[13.5px] font-bold text-sky-100 mb-4">Job Status Distribution</h3>
+                    {{-- Clean Donut Circle Bar (Rectangular Green Spread Removed) --}}
+                    <div class="glass-soft rounded-2xl p-5 border-emerald-500/20">
+                        <h3 class="text-[13.5px] font-bold text-sky-100 mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#22c55e]"></span>
+                            Job Status Distribution
+                        </h3>
                         <div class="flex items-center gap-6">
                             <div class="relative w-[150px] h-[150px] shrink-0">
                                 <svg viewBox="0 0 42 42" class="w-full h-full -rotate-90">
-                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="rgba(56,189,248,.2)" stroke-width="6"></circle>
-                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#22c55e" stroke-width="6"
+                                    <!-- Background Track -->
+                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="rgba(15, 23, 42, 0.8)" stroke-width="5.5"></circle>
+
+                                    <!-- Completed segment (89.2%) -->
+                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#22c55e" stroke-width="5.5"
                                         stroke-dasharray="89.2 100.8" stroke-dashoffset="0" pathLength="100" stroke-linecap="round"></circle>
-                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#38bdf8" stroke-width="6"
+
+                                    <!-- In Progress segment (7.1%) -->
+                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#38bdf8" stroke-width="5.5"
                                         stroke-dasharray="7.1 100.8" stroke-dashoffset="-89.2" pathLength="100" stroke-linecap="round"></circle>
-                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f59e0b" stroke-width="6"
+
+                                    <!-- Pending segment (10.7%) -->
+                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f59e0b" stroke-width="5.5"
                                         stroke-dasharray="10.7 100.8" stroke-dashoffset="-96.3" pathLength="100" stroke-linecap="round"></circle>
-                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f43f5e" stroke-width="6"
+
+                                    <!-- Cancelled segment (1.8%) -->
+                                    <circle cx="21" cy="21" r="15.9" fill="none" stroke="#f43f5e" stroke-width="5.5"
                                         stroke-dasharray="1.8 100.8" stroke-dashoffset="-107" pathLength="100" stroke-linecap="round"></circle>
                                 </svg>
+
+                                {{-- Center Stat Display --}}
                                 <div class="absolute inset-0 grid place-items-center text-center">
                                     <div>
-                                        <p class="text-xl font-extrabold text-white">1,246</p>
-                                        <p class="text-[10px] text-sky-300/70">Total Jobs</p>
+                                        <p class="text-xl font-extrabold text-white tracking-tight" style="text-shadow: 0 0 12px rgba(255,255,255,0.4);">1,246</p>
+                                        <p class="text-[10px] font-semibold text-sky-300/80 uppercase tracking-wider">Total Jobs</p>
                                     </div>
                                 </div>
                             </div>
+
+                            {{-- Legend Items --}}
                             <div class="space-y-2.5 text-[12.5px]">
                                 @php
                                 $legend = [
-                                ['Completed','1,112 (89.2%)','#22c55e'],
-                                ['In Progress','89 (7.1%)','#38bdf8'],
-                                ['Pending','134 (10.7%)','#f59e0b'],
-                                ['Cancelled','23 (1.8%)','#f43f5e'],
+                                ['Completed','1,112 (89.2%)','#22c55e','text-emerald-300'],
+                                ['In Progress','89 (7.1%)','#38bdf8','text-sky-300'],
+                                ['Pending','134 (10.7%)','#f59e0b','text-amber-300'],
+                                ['Cancelled','23 (1.8%)','#f43f5e','text-rose-300'],
                                 ];
                                 @endphp
-                                @foreach($legend as [$lbl,$val,$col])
+                                @foreach($legend as [$lbl,$val,$col,$txtCol])
                                 <div class="flex items-center gap-2">
-                                    <span class="w-2.5 h-2.5 rounded-full shadow" style="background:{{ $col }}"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full shadow" style="background:{{ $col }}; box-shadow: 0 0 10px {{ $col }};"></span>
                                     <span class="text-sky-200/80 w-[78px]">{{ $lbl }}</span>
-                                    <span class="font-semibold text-sky-100">{{ $val }}</span>
+                                    <span class="font-semibold {{ $txtCol }}" style="text-shadow: 0 0 8px {{ $col }}66">{{ $val }}</span>
                                 </div>
                                 @endforeach
                             </div>
                         </div>
                     </div>
 
-                    {{-- revenue trend --}}
-                    <div class="glass-soft rounded-2xl p-5 relative">
+                    {{-- Purple Revenue trend --}}
+                    <div class="glass-soft rounded-2xl p-5 relative border-purple-500/20">
                         <div class="flex items-center justify-between mb-2">
-                            <h3 class="text-[13.5px] font-bold text-sky-100">Revenue Trend</h3>
+                            <h3 class="text-[13.5px] font-bold text-purple-100 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-purple-400 shadow-[0_0_8px_#c084fc]"></span>
+                                Revenue Trend
+                            </h3>
                         </div>
                         <div class="relative h-[190px]">
-                            <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-[10px] text-sky-400/70 py-2">
+                            <div class="absolute left-0 top-0 h-full flex flex-col justify-between text-[10px] text-purple-300/70 py-2">
                                 <span>₹60L</span><span>₹40L</span><span>₹20L</span><span>₹0</span>
                             </div>
                             <svg viewBox="0 0 300 140" class="w-full h-full pl-8" preserveAspectRatio="none">
                                 <defs>
-                                    <linearGradient id="revFill" x1="0" y1="0" x2="0" y2="1">
-                                        <stop offset="0%" stop-color="#38bdf8" stop-opacity=".6" />
-                                        <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+                                    <linearGradient id="purpleRevFill" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#a855f7" stop-opacity=".65" />
+                                        <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
                                     </linearGradient>
                                 </defs>
                                 <polyline points="25,95 60,105 95,70 130,85 165,45 200,55 235,20 275,32"
-                                    fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                                    fill="none" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="drop-shadow-[0_0_10px_rgba(168,85,247,0.8)]" />
                                 <polygon points="25,95 60,105 95,70 130,85 165,45 200,55 235,20 275,32 275,140 25,140"
-                                    fill="url(#revFill)" />
-                                <circle cx="235" cy="20" r="4" fill="#fff" stroke="#38bdf8" stroke-width="3" />
+                                    fill="url(#purpleRevFill)" />
+                                <circle cx="235" cy="20" r="4.5" fill="#fff" stroke="#a855f7" stroke-width="3" class="drop-shadow-[0_0_8px_#a855f7]" />
                             </svg>
                             <div class="absolute" style="left:70%;top:2px;">
-                                <div class="glass-soft rounded-md px-2 py-1 text-[10.5px] font-bold text-sky-100 whitespace-nowrap shadow-md">₹42,68,750</div>
+                                <div class="bg-purple-950/90 border border-purple-400/50 rounded-md px-2 py-1 text-[10.5px] font-bold text-purple-100 whitespace-nowrap shadow-[0_0_15px_rgba(168,85,247,0.4)]">₹42,68,750</div>
                             </div>
                         </div>
-                        <div class="flex justify-between text-[10px] text-sky-400/70 pl-8 mt-1">
+                        <div class="flex justify-between text-[10px] text-purple-300/70 pl-8 mt-1">
                             <span>1 Feb</span><span>8 Feb</span><span>15 Feb</span><span>22 Feb</span><span>28 Feb</span>
                         </div>
                     </div>
@@ -655,67 +749,78 @@
 
                 {{-- top services + recent activity --}}
                 <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-5">
-                    <div class="glass-soft rounded-2xl p-5">
-                        <h3 class="text-[13.5px] font-bold text-sky-100 mb-4">Top Services</h3>
+                    {{-- Top Services with Individual Neon Gradients & Accents --}}
+                    <div class="glass-soft rounded-2xl p-5 border-sky-500/20">
+                        <h3 class="text-[13.5px] font-bold text-sky-100 mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-sky-400 shadow-[0_0_8px_#38bdf8]"></span>
+                            Top Services
+                        </h3>
                         <div class="space-y-3.5">
                             @php
                             $services = [
-                            ['AC Repair',452,'₹18,45,000',100],
-                            ['Plumbing',312,'₹9,80,000',69],
-                            ['Electrical',245,'₹7,25,000',54],
-                            ['Appliance',156,'₹4,30,000',35],
-                            ['Cleaning',81,'₹2,65,000',18],
+                            ['AC Repair',452,'₹18,45,000',100,'linear-gradient(90deg, #38bdf8, #8b5cf6)','#38bdf8'],
+                            ['Plumbing',312,'₹9,80,000',69,'linear-gradient(90deg, #0284c7, #38bdf8)','#0284c7'],
+                            ['Electrical',245,'₹7,25,000',54,'linear-gradient(90deg, #a855f7, #c084fc)','#c084fc'],
+                            ['Appliance',156,'₹4,30,000',35,'linear-gradient(90deg, #22c55e, #4ade80)','#4ade80'],
+                            ['Cleaning',81,'₹2,65,000',18,'linear-gradient(90deg, #f59e0b, #fbbf24)','#fbbf24'],
                             ];
                             @endphp
-                            @foreach($services as [$name,$jobs,$rev,$pct])
+                            @foreach($services as [$name,$jobs,$rev,$pct,$grad,$accent])
                             <div class="grid grid-cols-[90px_1fr_70px_90px] items-center gap-3 text-[12.5px]">
-                                <span class="text-sky-200/80">{{ $name }}</span>
-                                <div class="h-2.5 rounded-full bg-sky-950/80 overflow-hidden shadow-inner border-2 border-sky-400/30">
-                                    <div class="h-full rounded-full grad-cta" style="width:{{ $pct }}%"></div>
+                                <span class="text-sky-200/90 font-medium">{{ $name }}</span>
+                                <div class="h-2.5 rounded-full bg-slate-950/80 overflow-hidden shadow-inner border border-white/10">
+                                    <div class="h-full rounded-full transition-all duration-500" style="width:{{ $pct }}%; background: {{ $grad }}; box-shadow: 0 0 10px {{ $accent }}88"></div>
                                 </div>
-                                <span class="text-right text-sky-200/80">{{ $jobs }}</span>
-                                <span class="text-right font-semibold text-sky-100">{{ $rev }}</span>
+                                <span class="text-right text-sky-300/80 font-mono">{{ $jobs }}</span>
+                                <span class="text-right font-semibold" style="color: {{ $accent }}; text-shadow: 0 0 10px {{ $accent }}66">{{ $rev }}</span>
                             </div>
                             @endforeach
                         </div>
                     </div>
 
-                    <div class="glass-soft rounded-2xl p-5">
-                        <h3 class="text-[13.5px] font-bold text-sky-100 mb-4">Recent Activity</h3>
+                    {{-- Recent Activity with Harvi Neon Indicators --}}
+                    <div class="glass-soft rounded-2xl p-5 border-indigo-500/20">
+                        <h3 class="text-[13.5px] font-bold text-indigo-100 mb-4 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-indigo-400 shadow-[0_0_8px_#8b5cf6]"></span>
+                            Recent Activity
+                        </h3>
                         <div class="space-y-3.5 text-[12.5px]">
                             @php
                             $activity = [
-                            ['New job #J67890 created','2 min ago','#38bdf8','plus'],
-                            ['Technician Rahul started job #J67889','15 min ago','#0284c7','play'],
-                            ['Job #J67888 completed','1 hr ago','#22c55e','check'],
-                            ['Payment received for #J67887','2 hr ago','#f59e0b','rupee'],
-                            ['New customer registered','3 hr ago','#ec4899','user'],
+                            ['New job #J67890 created','2 min ago','#38bdf8','text-sky-200','border-sky-500/30'],
+                            ['Technician Rahul started job #J67889','15 min ago','#a855f7','text-purple-200','border-purple-500/30'],
+                            ['Job #J67888 completed','1 hr ago','#22c55e','text-emerald-200','border-emerald-500/30'],
+                            ['Payment received for #J67887','2 hr ago','#f59e0b','text-amber-200','border-amber-500/30'],
+                            ['New customer registered','3 hr ago','#ec4899','text-pink-200','border-pink-500/30'],
                             ];
                             @endphp
-                            @foreach($activity as [$txt,$time,$col,$icn])
-                            <div class="flex items-start gap-2.5">
-                                <span class="w-2 h-2 rounded-full mt-1.5 shrink-0 shadow" style="background:{{ $col }}"></span>
+                            @foreach($activity as [$txt,$time,$col,$txtClass,$borderClass])
+                            <div class="flex items-start gap-2.5 p-1.5 rounded-lg transition-colors hover:bg-white/5 border border-transparent hover:{{ $borderClass }}">
+                                <span class="w-2.5 h-2.5 rounded-full mt-1 shrink-0 shadow-lg" style="background:{{ $col }}; box-shadow: 0 0 10px {{ $col }}"></span>
                                 <div class="flex-1">
-                                    <p class="text-sky-100">{{ $txt }}</p>
+                                    <p class="{{ $txtClass }} font-medium">{{ $txt }}</p>
                                 </div>
-                                <span class="text-sky-400/70 whitespace-nowrap">{{ $time }}</span>
+                                <span class="text-sky-400/60 text-[11px] mono whitespace-nowrap">{{ $time }}</span>
                             </div>
                             @endforeach
                         </div>
                     </div>
                 </div>
 
-                {{-- technician tracking --}}
-                <div class="glass-soft rounded-2xl p-5">
+                {{-- Technician Tracking with Harvi Neon Accents --}}
+                <div class="glass-soft rounded-2xl p-5 border-cyan-500/20">
                     <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
-                        <h3 class="text-[13.5px] font-bold text-sky-100">Technician Tracking</h3>
+                        <h3 class="text-[13.5px] font-bold text-cyan-100 flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_8px_#06b6d4]"></span>
+                            Technician Tracking
+                        </h3>
                         <div class="flex text-[12px] gap-1 glass-soft rounded-lg p-1">
                             <button class="px-3 py-1 rounded-md grad-cta text-white font-semibold">Live Map</button>
                             <button class="px-3 py-1 rounded-md text-sky-200">Performance</button>
                         </div>
                     </div>
                     <div class="grid grid-cols-1 lg:grid-cols-[1.4fr_1fr] gap-4">
-                        {{-- map --}}
+                        {{-- Map --}}
                         <div class="relative rounded-xl overflow-hidden h-[230px] bg-[#031122] border-3 border-sky-400/30 border-t-4 border-t-sky-300/40 shadow-inner">
                             <svg viewBox="0 0 400 230" class="absolute inset-0 w-full h-full opacity-70">
                                 <g stroke="rgba(56,189,248,.35)" stroke-width="1">
@@ -731,33 +836,36 @@
                                 </g>
                             </svg>
                             @php
-                            $pins = [['top-[35%] left-[18%]','#22c55e'],['top-[55%] left-[38%]','#38bdf8'],['top-[30%] left-[58%]','#38bdf8'],['top-[62%] left-[72%]','#38bdf8'],['top-[42%] left-[85%]','#8b5cf6']];
+                            $pins = [['top-[35%] left-[18%]','#22c55e'],['top-[55%] left-[38%]','#38bdf8'],['top-[30%] left-[58%]','#a855f7'],['top-[62%] left-[72%]','#f59e0b'],['top-[42%] left-[85%]','#ec4899']];
                             @endphp
                             @foreach($pins as [$pos,$col])
-                            <span class="absolute {{ $pos }} w-3 h-3 rounded-full pulse-dot" style="background:{{ $col }};color:{{ $col }}"></span>
+                            <span class="absolute {{ $pos }} w-3 h-3 rounded-full pulse-dot" style="background:{{ $col }}; color:{{ $col }}; filter: drop-shadow(0 0 8px {{ $col }});"></span>
                             @endforeach
                         </div>
 
-                        {{-- technician list --}}
+                        {{-- Technician List with Color Badges --}}
                         <div class="space-y-3">
                             @php
                             $techs = [
-                            ['Rahul Singh','In Progress','Connaught Place','4.9'],
-                            ['Amit Kumar','On the Way','Karol Bagh','4.6'],
-                            ['Vikram Das','In Progress','Rajouri Garden','4.7'],
-                            ['Sanjay Patel','Completed','Dwarka','4.8'],
+                            ['Rahul Singh','In Progress','Connaught Place','4.9','#38bdf8','text-sky-300'],
+                            ['Amit Kumar','On the Way','Karol Bagh','4.6','#a855f7','text-purple-300'],
+                            ['Vikram Das','In Progress','Rajouri Garden','4.7','#f59e0b','text-amber-300'],
+                            ['Sanjay Patel','Completed','Dwarka','4.8','#22c55e','text-emerald-300'],
                             ];
                             @endphp
-                            @foreach($techs as [$name,$status,$loc,$rating])
-                            <div class="flex items-center gap-3">
-                                <div class="w-9 h-9 rounded-full grad-brand grid place-items-center text-[11px] font-bold text-white shrink-0">
+                            @foreach($techs as [$name,$status,$loc,$rating,$statusCol,$txtCol])
+                            <div class="flex items-center gap-3 p-1.5 rounded-xl transition-all hover:bg-white/5 border border-transparent hover:border-white/10">
+                                <div class="w-9 h-9 rounded-full grad-brand grid place-items-center text-[11px] font-bold text-white shrink-0 shadow-[0_0_10px_rgba(56,189,248,0.3)]">
                                     {{ collect(explode(' ',$name))->map(fn($p)=>$p[0])->implode('') }}
                                 </div>
                                 <div class="flex-1 min-w-0">
                                     <p class="text-[12.5px] font-semibold text-sky-100 truncate">{{ $name }}</p>
-                                    <p class="text-[11px] text-sky-300/70 truncate">{{ $status }} · {{ $loc }}</p>
+                                    <p class="text-[11px] text-sky-300/70 truncate flex items-center gap-1.5 mt-0.5">
+                                        <span class="w-1.5 h-1.5 rounded-full inline-block" style="background: {{ $statusCol }}; box-shadow: 0 0 6px {{ $statusCol }}"></span>
+                                        <span class="{{ $txtCol }} font-medium">{{ $status }}</span> · {{ $loc }}
+                                    </p>
                                 </div>
-                                <span class="text-[11.5px] font-semibold flex items-center gap-1 shrink-0 text-sky-100">
+                                <span class="text-[11.5px] font-semibold flex items-center gap-1 shrink-0 text-amber-300 bg-amber-500/10 border border-amber-500/30 px-2 py-0.5 rounded-md shadow-[0_0_8px_rgba(245,158,11,0.2)]">
                                     <svg class="w-3 h-3 text-amber-400" viewBox="0 0 24 24" fill="currentColor">
                                         <path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z" />
                                     </svg>
